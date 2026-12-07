@@ -114,17 +114,6 @@ a:focus-visible,
   position: absolute;
   inset: 0 0 0.48vw 0;
   background: var(--dark);
-  clip-path: polygon(31% 0, 100% 0, 100% 100%, 21.8% 100%);
-}
-.site-header nav::after {
-  content: "";
-  position: absolute;
-  top: 0;
-  bottom: 0.48vw;
-  left: 0;
-  width: 31.1%;
-  background: var(--red);
-  clip-path: polygon(32% 0, 100% 0, 70% 100%, 0 100%);
 }
 .site-header nav ul {
   position: relative;
