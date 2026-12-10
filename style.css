@@ -109,6 +109,9 @@ a:focus-visible,
   background: var(--red);
   clip-path: polygon(10% 0, 100% 0, 100% 100%, 0 100%);
 }
+.burger-close {
+  display: none;
+}
 .site-header nav::before {
   content: "";
   position: absolute;
@@ -742,8 +745,18 @@ footer a:hover {
     font-size: 1rem;
     padding: 10px 0;
   }
-  #menu:checked ~ nav {
+  .burger {
+    z-index: 3;
+  }
+  .burger-close {
+    display: none;
+  }
+  #site-nav:target {
     display: block;
+  }
+  #site-nav:target ~ .burger-close {
+    display: grid;
+    z-index: 4;
   }
   .hero {
     aspect-ratio: auto;
